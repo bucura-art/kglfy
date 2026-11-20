@@ -5,6 +5,8 @@ import os, math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
+import utils.transport
+import utils.session
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tex', 'tour')
 os.makedirs(OUT, exist_ok=True)
 
